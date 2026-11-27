@@ -1,0 +1,11 @@
+[package]
+name = "keyd-app-mapper"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+x11rb = { version = "0.13", features = ["allow-unsafe-code"] }
+glob = "0.3"
+clap = { version = "4", features = ["derive"] }
+nix = { version = "0.29", features = ["signal", "fs"] }
+libc = "0.2"
